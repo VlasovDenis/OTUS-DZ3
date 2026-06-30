@@ -1,0 +1,384 @@
+[
+  {
+    "parties": {
+      "organization_1": {
+        "full_name": "Общество с ограниченной ответственностью «СтройИнвест»",
+        "inn": "7712345678",
+        "kpp": "771201001",
+        "ogrn": null,
+        "address": null
+      },
+      "organization_2": {
+        "full_name": "Индивидуальный предприниматель Петров П.П.",
+        "inn": "123456789012",
+        "kpp": null,
+        "ogrn": null,
+        "address": null
+      }
+    },
+    "dates": {
+      "signing_date": "2024-12-25",
+      "effective_date": null,
+      "expiry_date": null,
+      "other_dates": [
+        {
+          "description": "Дата окончания работ",
+          "date": "2025-01-25"
+        }
+      ]
+    },
+    "amounts": {
+      "total": {
+        "value": 1500000.0,
+        "currency": "RUB"
+      },
+      "advance": {
+        "value": null,
+        "currency": null
+      },
+      "guarantee_retention": {
+        "value": null,
+        "currency": null
+      }
+    },
+    "deadlines": {
+      "performance_period": {
+        "value": 30,
+        "unit": "days"
+      },
+      "specific_dates": [
+        {
+          "description": "Дата окончания работ",
+          "date": "2025-01-25"
+        }
+      ],
+      "payment_schedule": null,
+      "notification_period": {
+        "value": null,
+        "unit": null
+      }
+    },
+    "_test_info": {
+      "test_name": "Договор подряда (стандартный)",
+      "expected_issues": []
+    }
+  },
+  {
+    "parties": {
+      "organization_1": {
+        "full_name": "Общество с ограниченной ответственностью «ТехноСервис»",
+        "inn": null,
+        "kpp": null,
+        "ogrn": null,
+        "address": null
+      },
+      "organization_2": {
+        "full_name": "Гражданин Сидоров С.С.",
+        "inn": null,
+        "kpp": null,
+        "ogrn": null,
+        "address": null
+      }
+    },
+    "dates": {
+      "signing_date": "2025-01-10",
+      "effective_date": null,
+      "expiry_date": "2025-12-31",
+      "other_dates": []
+    },
+    "amounts": {
+      "total": {
+        "value": null,
+        "currency": null
+      },
+      "advance": {
+        "value": null,
+        "currency": null
+      },
+      "guarantee_retention": {
+        "value": null,
+        "currency": null
+      }
+    },
+    "deadlines": {
+      "performance_period": {
+        "value": null,
+        "unit": null
+      },
+      "specific_dates": [
+        {
+          "description": "Дата окончания действия доверенности",
+          "date": "2025-12-31"
+        }
+      ],
+      "payment_schedule": null,
+      "notification_period": {
+        "value": null,
+        "unit": null
+      }
+    },
+    "_test_info": {
+      "test_name": "Доверенность (без данных)",
+      "expected_issues": [
+        "Нет сумм",
+        "Нет сроков выполнения"
+      ]
+    }
+  },
+  {
+    "parties": {
+      "organization_1": {
+        "full_name": "Общество с ограниченной ответственностью «Северный Свет»",
+        "inn": "7812345678",
+        "kpp": "781201001",
+        "ogrn": null,
+        "address": null
+      },
+      "organization_2": {
+        "full_name": "Общество с ограниченной ответственностью «Южный Ветер»",
+        "inn": "7890123456",
+        "kpp": "789201002",
+        "ogrn": null,
+        "address": null
+      }
+    },
+    "dates": {
+      "rent_payment_period": {
+        "value": "1",
+        "unit": "month"
+      },
+      "rent_payment_amount": {
+        "value": 75000.0,
+        "currency": "RUB"
+      }
+    },
+    "amounts": {
+      "total": {
+        "value": null,
+        "currency": "RUB"
+      },
+      "advance": {
+        "value": null,
+        "currency": null
+      },
+      "guarantee_retention": {
+        "value": 150000.0,
+        "currency": "RUB"
+      }
+    },
+    "deadlines": {
+      "performance_period": {
+        "value": null,
+        "unit": null
+      },
+      "specific_dates": [],
+      "payment_schedule": "null",
+      "notification_period": {
+        "value": null,
+        "unit": null
+      }
+    },
+    "_test_info": {
+      "test_name": "Договор аренды (сложный)",
+      "expected_issues": []
+    }
+  },
+  {
+    "parties": {
+      "organization_1": {
+        "full_name": "Общество с ограниченной ответственностью «СтройИнвэст»",
+        "inn": "7712345678",
+        "kpp": "771201001",
+        "ogrn": null,
+        "address": null
+      },
+      "organization_2": {
+        "full_name": "Индивидуальный предприниматель Петров П.П.",
+        "inn": null,
+        "kpp": null,
+        "ogrn": null,
+        "address": null
+      }
+    },
+    "dates": {
+      "signing_date": "2024-12-25",
+      "effective_date": null,
+      "expiry_date": "2025-01-25",
+      "other_dates": [
+        {
+          "description": "Дата окончания работ",
+          "date": "2025-01-25"
+        }
+      ]
+    },
+    "amounts": {
+      "total": {
+        "value": 1500000.0,
+        "currency": "RUB"
+      },
+      "advance": {
+        "value": null,
+        "currency": null
+      },
+      "guarantee_retention": {
+        "value": null,
+        "currency": null
+      }
+    },
+    "deadlines": {
+      "performance_period": {
+        "value": 30,
+        "unit": "days"
+      },
+      "specific_dates": [
+        {
+          "description": "Дата окончания работ",
+          "date": "2025-01-25"
+        }
+      ],
+      "payment_schedule": null,
+      "notification_period": {
+        "value": null,
+        "unit": null
+      }
+    },
+    "_test_info": {
+      "test_name": "Договор с опечатками (OCR)",
+      "expected_issues": [
+        "Опечатки",
+        "Имитация плохого OCR"
+      ]
+    }
+  },
+  {
+    "parties": {
+      "organization_1": {
+        "full_name": "Общество с ограниченной ответственностью «ТехноПром»",
+        "inn": null,
+        "kpp": null,
+        "ogrn": null,
+        "address": null
+      },
+      "organization_2": {
+        "full_name": "Общество с ограниченной ответственностью «ИнноТех»",
+        "inn": null,
+        "kpp": null,
+        "ogrn": null,
+        "address": null
+      }
+    },
+    "dates": {
+      "signing_date": "2024-11-15",
+      "effective_date": null,
+      "expiry_date": null,
+      "other_dates": [
+        {
+          "description": "Срок действия Соглашения",
+          "date": "2027-11-15"
+        }
+      ]
+    },
+    "amounts": {
+      "total": {
+        "value": null,
+        "currency": null
+      },
+      "advance": {
+        "value": null,
+        "currency": null
+      },
+      "guarantee_retention": {
+        "value": null,
+        "currency": null
+      }
+    },
+    "deadlines": {
+      "performance_period": {
+        "value": null,
+        "unit": null
+      },
+      "specific_dates": [
+        {
+          "description": "Срок действия Соглашения",
+          "date": "2027-11-15"
+        }
+      ],
+      "payment_schedule": null,
+      "notification_period": {
+        "value": null,
+        "unit": null
+      }
+    },
+    "_test_info": {
+      "test_name": "Соглашение о конфиденциальности (NDA)",
+      "expected_issues": [
+        "Нет ИНН",
+        "Нет сумм"
+      ]
+    }
+  },
+  {
+    "parties": {
+      "organization_1": {
+        "full_name": "Общество с ограниченной ответственностью «Поставщик»",
+        "inn": null,
+        "kpp": null,
+        "ogrn": null,
+        "address": null
+      },
+      "organization_2": {
+        "full_name": "Общество с ограниченной ответственностью «Покупатель»",
+        "inn": null,
+        "kpp": null,
+        "ogrn": null,
+        "address": null
+      }
+    },
+    "dates": {
+      "signing_date": "2024-12-10",
+      "effective_date": "2024-12-31",
+      "expiry_date": "2025-12-31",
+      "other_dates": [
+        {
+          "description": "Срок поставки",
+          "date": "2024-12-25"
+        }
+      ]
+    },
+    "amounts": {
+      "total": {
+        "value": 500000.0,
+        "currency": "RUB"
+      },
+      "advance": {
+        "value": null,
+        "currency": null
+      },
+      "guarantee_retention": {
+        "value": null,
+        "currency": null
+      }
+    },
+    "deadlines": {
+      "performance_period": {
+        "value": 15,
+        "unit": "days"
+      },
+      "specific_dates": [
+        {
+          "description": "Срок поставки",
+          "date": "2024-12-25"
+        }
+      ],
+      "payment_schedule": null,
+      "notification_period": {
+        "value": null,
+        "unit": null
+      }
+    },
+    "_test_info": {
+      "test_name": "Длинный договор поставки",
+      "expected_issues": []
+    }
+  }
+]

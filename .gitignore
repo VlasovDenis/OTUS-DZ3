@@ -1,0 +1,18 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Local packages (large files)
+my_packages/
+
+# Data (large files)
+data/
+processed_data/
+
+# Virtual environments
+.venv
+.env
