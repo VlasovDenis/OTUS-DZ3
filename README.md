@@ -118,8 +118,8 @@ YC_API_KEY=ваш_ключ_апи
 YC_FOLDER_ID=ваш_id_папки
 
 # Настройки прокси (если работаете через корпоративный прокси)
-WPAD_URL=http://wpad.eabr.loc/wpad.dat
-PROXY_LIST=spx.eabr.loc:8080,proxy.eabr.loc:8080,wpad.eabr.loc:8080
+WPAD_URL=адрес прокси
+PROXY_LIST=адреса прокси
 ```
 
 6. Загрузка датасета
